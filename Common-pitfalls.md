@@ -3,8 +3,7 @@ Will my stack pass underscores(_) in http headers?
 | Name  | action  | link | notes | 
 |---|---|---|---|
 | nginx  | depends on config | [nginx docs](http://nginx.org/en/docs/http/ngx_http_core_module.html#underscores_in_headers) | can be configured |
-| haproxy  | yes | It works, beware,  
-There are post that had a bad test setup | Passes without action | 
+| haproxy  | yes | It works, beware [bad info](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwjamPijvZfnAhXSJt8KHZeJDecQFjAAegQIBBAB&url=https%3A%2F%2Fserverfault.com%2Fquestions%2F855720%2Fhow-to-prevent-haproxy-from-dropping-http-headers-with-underscores&usg=AOvVaw2m5ekDMv6O55XBAI164DvM) | Passes without action | 
 | Azure application gw  | no | [azure docs](https://docs.microsoft.com/en-us/azure/application-gateway/rewrite-http-headers)  | Currently underscore(_) not supported in header names | 
 | AWS ALB  | depends on config  | [aws docs](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/application-load-balancers.html) | routing.http.drop_invalid_header_fields.enabled became the default and was reverted |
 
