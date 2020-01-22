@@ -11,5 +11,8 @@ Will my stack pass underscores(_) in http headers?
 
 
 
-
 Underscores are RFC compliant, but.. **If you have the option, avoid it!**
+
+Will my stack change my http headers?
+
+In general if http/2 support is enabled it's likely your header names will be changed to lowercase per [RFC7540](https://tools.ietf.org/html/rfc7540#section-8.1.2)
